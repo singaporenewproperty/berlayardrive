@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://berlayardriveadmin.showflat.com.sg/sitemap.xml
